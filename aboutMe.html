@@ -5,10 +5,10 @@
     <title>Portfolio Website</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="/Public/CSS/aboutMe.css">
-    <link rel="stylesheet" type="text/css" href="/Public/CSS/menu.css">
+    <link rel="stylesheet" type="text/css" href="./Public/CSS/aboutMe.css">
+    <link rel="stylesheet" type="text/css" href="./Public/CSS/menu.css">
     <link href="https://fonts.googleapis.com/css?family=PT+Serif:700" rel="stylesheet">
-    <link rel="shortcut icon" href="/Public/images/Rez-Pic.jpg" type="image/x-icon">
+    <link rel="shortcut icon" href="./Public/images/Rez-Pic.jpg" type="image/x-icon">
     <!--Start Script is for Mobile menu display-->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
     
@@ -25,21 +25,22 @@
         })
       });
     </script> <!--Ends Script is for Mobile menu display-->
+    <link rel="stylesheet" href="./Public/CSS/about-profile.css">
   </head>
 
   <body>
     <header>
       <nav>
         <ul class="nav-list">
-          <li class="nav-item1"><a href= 'index.html'><img  src= '/Public/images/Rez-Pic.jpg'></a></li>
+          <li class="nav-item1"><a href= 'index.html'><img  src= './Public/images/Rez-Pic.jpg'></a></li>
           <li class="nav-item"><a href= "index.html"  title="Find Out About All Businesses Here">Home</a></li>
           <!--TITLE acts as a tooltip HOWEVER; <span class= "TooltipContent" >Tooltip text</span> a kind of tooltip is SPAN tooltip, check the css page's explanation-->
           <li class="nav-item" data-tooltip="See Project Portfolios Here" ><a href= "portfolioProjects.html" >Portfolio Projects</a></li>
           <li class="nav-item"><a href= "aboutMe.html">About Me</a></li> <!--Adding TITLE here helps you create TOOLTIP-->
-          <li class="nav-item"><a href="/Posts.html">Members Posts</a></li>
+          <li class="nav-item"><a href="./Posts.html">Members Posts</a></li>
           <li class="nav-item button" id="logOutbtn" onclick="logout()"> <a href="#">Log Out</a> </li>
-          <li class="nav-item button" id="logInbtn" onclick="login()"><a href= "/Public/Social-Log/signIN.html" >Login</a></li>          
-          <li class="nav-item button Secondary" id="RegBTN"><a href="/Public/Social-Log/Registration/registration.html">Register</a></li>
+          <li class="nav-item button" id="logInbtn" onclick="login()"><a href= "./Public/Social-Log/signIN.html" >Login</a></li>          
+          <li class="nav-item button Secondary" id="RegBTN"><a href="./Public/Social-Log/Registration/registration.html">Register</a></li>
 
           <li class="toggle"><span class="bars"></span>Menu</li>
         </ul>
@@ -47,52 +48,31 @@
     </header>   
 
     <!--Bottom Section Area For Team Members display-->
-    <div class="BusinessTeam">
-      <div>
-        <img src="/Public/images/staff/RezSo.png" title="Team1ImageTooltip" alt="Team1Image">
-        <h3>Rez So</h3>
-      </div>
-      <div class ="BusinessTeamContent">
-        <h2>Junior FullStack WebDeveloper, Fully Ready For Your Tasks & Projects</h2>
-        <p>Possesses 10+ years of IT, Website, and business knowledge, experience, and designing any website's full life cycle. 
-          1+ year professional web-development experience & study. 
-          Core technical skills include React.JS, Redux, Routes, Node, Git, CSS with full Stripe Payment, Google's Firebase, integrated FireStore RealTime DB,
-          NoSQL, APIs, HTTP requests with Axios, STATEs, Widgets, user Authentication & Authorization, fully components based
-          reusable functions.
-        </p>
-
-        <h4> Other Skills</h4>
-        <ul>
-          <li> Full Stack Development Strategic (Junior)</li>
-          <li>Front & Back End Development </li>
-          <li>Sales Knowledge</li>        
-          <li>Google Analytics; Google APIs; Google ADs, Google Search, Google Business; Google Cloud, Google Workspaces; Google AdSense. </li>
-          <li>Exceptional Communication Skills </li>
-          <li>Advance Microsoft Office, Excel </li>
-          <li>Quality Assurance and Control </li>
-          <li>Advance project Management Skills </li>
-          <li>Great Leadership Skills, Relationship Management, Analysts, Team Leadership, Solution Advice, Presentation Management, Efficient Delivery, Communication, Strategic Planning, Creative Managements.</li>
-      </ul>  
-      </p>
-        <h4> Education</h4>
-        <p>
-          Bachelor Business Management Diploma.	Kings College London 2018
-        </p>
-
-      </div>
-      <!--<a href="https://www.google.com/">
+    <main class="about-profile">
+      <section class="about-intro">
+        <img src="./Public/images/staff/RezSo.png" alt="Reza Soheily">
         <div>
-          <img src="images/staff/Employee2.png" title="Team2ImageTooltip" alt="Team2Image">
-          <h3> Pls Ask</h3>
+          <p class="about-kicker">Founder · Entrepreneur · Developer</p>
+          <h1>Reza Soheily</h1>
+          <p>I am a London-based entrepreneur and developer with over a decade of experience across business development, events, marketing and technology. I build digital platforms that help people connect and create business opportunities.</p>
+          <div class="about-links">
+            <a href="https://www.linkedin.com/in/reza-soheily/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="./portfolioProjects.html">Explore projects</a>
+          </div>
         </div>
-      </a>
-      <a href="https://www.google.com/">
-        <div>
-          <img src="images/staff/employee-two.webp" title="Team3ImageTooltip" alt="Team3Image">
-          <h3> Team 3</h3>
-        </div>
-      </a>-->
-    </div>  
+      </section>
+      <section class="about-len">
+        <p class="about-kicker">Featured venture</p>
+        <h2>London Entrepreneurs Network</h2>
+        <p>I founded and direct LEN to help entrepreneurs and businesses connect. The platform brings together business profiles, offers and needs, networking events and opportunities for mentoring and introductions.</p>
+        <p>My work spans the business and the technology behind it, including member experiences and the platform’s Laravel, Nuxt and Ionic applications.</p>
+        <div class="about-links"><a href="https://www.londonentrepreneursnetwork.com/" target="_blank" rel="noopener noreferrer">Visit LEN ↗</a></div>
+      </section>
+      <section class="about-skills">
+        <h2>Areas of focus</h2>
+        <ul><li>Entrepreneurship and business development</li><li>Full-stack web development and AI-assisted workflows</li><li>Events, marketing and relationship management</li><li>Strategic planning and project delivery</li></ul>
+      </section>
+    </main>
 
     <!--Bottom Section Area For ContactUs FORM, Map, Address Display-->
     <div class="ContactDetails">
