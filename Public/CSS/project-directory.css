@@ -1,0 +1,59 @@
+/* Shared project directory on the home and portfolio pages. */
+.project-directory {
+  box-sizing: border-box;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  text-align: left;
+}
+.directory-heading {
+  text-align: center;
+  color: #17324d;
+  margin: 2rem 1rem 0;
+}
+.project-directory .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1rem;
+}
+.project-directory .project-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.35rem;
+  background: #fff;
+  border: 1px solid #d5e0e9;
+  border-radius: 12px;
+  color: #263b4e;
+  box-shadow: 0 3px 12px rgba(23, 50, 77, .06);
+}
+.project-directory .project-card h3 {
+  margin: .35rem 0 .65rem;
+  color: #17324d;
+  font-size: 1.3rem;
+}
+.project-directory .project-card p {
+  margin: 0 0 .8rem;
+  line-height: 1.5;
+}
+.project-directory .project-access {
+  color: #526b80;
+  font-size: .82rem;
+}
+.project-directory .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: auto;
+}
+.project-directory .project-links a {
+  color: #075d99;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.project-directory .project-links a:focus-visible {
+  outline: 2px solid #075d99;
+  outline-offset: 3px;
+}
