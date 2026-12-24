@@ -5,10 +5,10 @@
     <title>Portfolio Website</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="/Public/CSS/style.css">
-    <link rel="stylesheet" type="text/css" href="/Public/CSS/menu.css">
+    <link rel="stylesheet" type="text/css" href="./Public/CSS/style.css">
+    <link rel="stylesheet" type="text/css" href="./Public/CSS/menu.css">
     <link href="https://fonts.googleapis.com/css?family=PT+Serif:700" rel="stylesheet">
-    <link rel="shortcut icon" href="/Public/images/Rez-Pic.jpg" type="/Public/image/x-icon">
+    <link rel="shortcut icon" href="./Public/images/Rez-Pic.jpg" type="./Public/image/x-icon">
     <!--Start Script is for Mobile menu display-->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
     <script>
@@ -24,29 +24,28 @@
         })
       });
     </script> <!--Ends Script is for Mobile menu display-->
-    <link rel="stylesheet" href="/Public/CSS/project-directory.css">
+    <link rel="stylesheet" href="./Public/CSS/project-directory.css">
   </head>
 
   <body>
     <header>
       <nav>
         <ul class="nav-list">
-          <li class="nav-item1"><a href= 'index.html'><img  src= '/Public/images/Rez-Pic.jpg'></a></li>
+          <li class="nav-item1"><a href= 'index.html'><img  src= './Public/images/Rez-Pic.jpg'></a></li>
           <li class="nav-item"><a href= 'index.html'  title="Find Out About All Businesses Here">Home</a></li>
           <!--TITLE acts as a tooltip HOWEVER; <span class= "TooltipContent" >Tooltip text</span> a kind of tooltip is SPAN tooltip, check the css page's explanation-->
           <li class="nav-item" data-tooltip="See Project Portfolios Here" ><a href= "portfolioProjects.html" >Portfolio Projects</a></li>
           <li class="nav-item"><a href= "aboutMe.html">About Me</a></li> <!--Adding TITLE here helps you create TOOLTIP-->
-          <li class="nav-item"><a href="/Posts.html">Members Posts</a></li>
+          <li class="nav-item"><a href="./Posts.html">Members Posts</a></li>
           <li class="nav-item button" id="logOutbtn" onclick="logout()"> <a href="#">Log Out</a> </li>
           <li class="nav-item button" id="logInbtn" onclick="login()"><a href= "../Public/Social-Log/signIN.html" >Login</a></li>          
-          <li class="nav-item button Secondary" id="RegBTN"><a href= "/Public/Social-Log/Registration/registration.html">Register</a></li>
+          <li class="nav-item button Secondary" id="RegBTN"><a href= "./Public/Social-Log/Registration/registration.html">Register</a></li>
           <li class="toggle"><span class="bars"></span>Menu</li>
         </ul>
       </nav>
         
       <!--Top Section area-->
       <div class="ImageCoverHome">
-        <iframe class="Iframe" src="https://main--ts-particles-background.netlify.app/"></iframe> <!-- My Iframe tsParticles project can be found at:https://ts-particles-background.netlify.app/ -->
         <h1 id="portfolioH1">Rez So: Junior FullStack WebDeveloper</h1>
       </div>  
 
@@ -106,7 +105,7 @@
         <div><h2>I Cover & Apply Any Expertise You Need</h2></div>
       <a href="aboutMe.html">
         <div>
-          <img src="/Public/images/staff/RezSo.png" title="Team1ImageTooltip" alt="Team1Image">
+          <img src="./Public/images/staff/RezSo.png" title="Team1ImageTooltip" alt="Team1Image">
           <h3> Rez So</h3>
         </div>
       </a> -->
@@ -142,6 +141,6 @@
     <!-- SweetAlert Script for nice popups https://sweetalert.js.org/-->
     <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
     <!-- Our script must be loaded after firebase references -->
-    <script src="/Public/Social-Log/Registration/script.js"></script>
+    <script src="./Public/Social-Log/Registration/script.js"></script>
 
 </html>

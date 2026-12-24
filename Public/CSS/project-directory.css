@@ -57,3 +57,13 @@
   outline: 2px solid #075d99;
   outline-offset: 3px;
 }
+
+/* Keep the home banner independent of the retired particle demos. */
+.ImageCoverHome {
+  background: linear-gradient(120deg, #17324d, #176b9b);
+}
+.ImageCoverHome h1 {
+  position: static;
+  color: #fff;
+  padding: 0 1rem;
+}
