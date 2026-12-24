@@ -85,3 +85,7 @@
   border: 0;
   pointer-events: none;
 }
+
+/* Keep the portfolio footer close to the project grid. */
+.footerClass { height: auto; min-height: 0; padding: .8rem 1rem; background: none; align-items: center; justify-content: center; }
+.footerClass footer { margin: 0; }
