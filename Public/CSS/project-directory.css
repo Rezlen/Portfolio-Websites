@@ -86,6 +86,7 @@
   pointer-events: none;
 }
 
-/* Keep the portfolio footer close to the project grid. */
-.footerClass { height: 8rem; min-height: 0; padding: .8rem 1rem; align-items: center; justify-content: center; }
-.footerClass footer { margin: 0; }
+/* Prevent extra space below footer */
+html {
+  flex-wrap: nowrap;
+}
