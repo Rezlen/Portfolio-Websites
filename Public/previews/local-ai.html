@@ -1,1 +1,31 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="preview.css"><title>local-ai preview</title></head><body class="dark"><main class="screen"><div class="bar"><span><i class="dot"></i>Local AI Agent</span><span class="tag">Preview</span></div><h1>Local agent workspace</h1><div class="row"><div class="box"><b>Coding</b><div class="line"></div><div class="line short"></div></div><div class="box"><b>Marketing</b><div class="line"></div><div class="line short"></div></div><div class="box"><b>Jobs</b><div class="line"></div><div class="line short"></div></div></div><p class="note">Illustrative interface · no live data</p></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenCode interface preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { font: 2.2vw Arial, sans-serif; color: #24292f; background: #fff; }
+    .window { display: flex; flex-direction: column; height: 100%; border: 1px solid #dfe3e7; }
+    .tabs { display: flex; align-items: center; gap: 1.5vw; height: 14%; padding: 0 3vw; border-bottom: 1px solid #ebedf0; }
+    .mark { font-weight: 700; font-size: 2.8vw; }
+    .tab { padding: 1.2vw 3vw; border-radius: 1.2vw; background: #f0f1f3; font-weight: 600; }
+    .main { display: flex; flex: 1; align-items: center; justify-content: center; padding: 2vw; }
+    .wordmark { color: #eceef0; font: 700 11vw monospace; letter-spacing: -.9vw; }
+    .composer { margin: 0 8% 5%; border: 1px solid #d9dde1; border-radius: 2vw; padding: 2.8vw 3vw; box-shadow: 0 1px 5px #0000000d; }
+    .prompt { color: #858b92; font-size: 2.5vw; }
+    .controls { display: flex; justify-content: space-between; margin-top: 3vw; color: #5b646e; font-size: 1.9vw; }
+    .note { position: absolute; right: 2.5vw; top: 2.5vw; color: #526b80; font-size: 1.5vw; }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="tabs"><span class="mark">▦</span><span class="tab">Session</span><span>＋</span></div>
+    <div class="main"><div class="wordmark">opencode</div></div>
+    <div class="composer"><div class="prompt">Ask anything, / for commands, @ for context…</div><div class="controls"><span>＋ &nbsp; Build &nbsp; · &nbsp; Local model</span><span>↑</span></div></div>
+  </div>
+  <span class="note">Interface preview</span>
+</body>
+</html>

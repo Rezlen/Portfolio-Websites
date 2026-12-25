@@ -57,6 +57,24 @@
   outline: 2px solid #075d99;
   outline-offset: 3px;
 }
+.project-directory .local-agent-address {
+  color: #526b80;
+  font-size: .85rem;
+  overflow-wrap: anywhere;
+}
+.project-directory .project-links .local-agent-launch {
+  display: inline-flex;
+  align-items: center;
+  padding: .6rem .8rem;
+  border-radius: 7px;
+  background: #176b9b;
+  color: #fff;
+  text-decoration: none;
+}
+.project-directory .project-links .local-agent-launch:hover,
+.project-directory .project-links .local-agent-launch:focus-visible {
+  background: #104c70;
+}
 
 /* Keep the home banner independent of the retired particle demos. */
 .ImageCoverHome {
